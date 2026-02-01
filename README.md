@@ -83,7 +83,7 @@ Stakeholder-focused reporting
 
 🔗 Live Dashboard
 
-👉 [Add your Power BI Service link here]
+👉 power Bi - https://app.powerbi.com/groups/me/reports/75e3d720-31c1-4be3-8e99-6cbbdb9e8bf2/ReportSection01dc1c144e5a281e66dd?experience=power-bi
 
 📚 Learning Outcome
 
